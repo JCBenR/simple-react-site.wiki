@@ -1,5 +1,3 @@
-# Images & Videos
-
 ## Images
 
 ### Portrait
