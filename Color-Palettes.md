@@ -1,5 +1,3 @@
-# Color Palettes
-
 ## Open Water
 
 ![](https://scontent-lcy1-1.cdninstagram.com/v/t51.2885-15/sh0.08/e35/s750x750/100931763_277667080024906_5166386193380267131_n.jpg?tp=1&_nc_ht=scontent-lcy1-1.cdninstagram.com&_nc_cat=110&_nc_ohc=nf2G435uK5EAX-9iTlK&edm=AP_V10EBAAAA&ccb=7-4&oh=aead5e53704b1d4846b1285359b5a496&oe=60E6A555&_nc_sid=4f375e)
