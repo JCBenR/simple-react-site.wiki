@@ -7,6 +7,7 @@
 
 [boat in water](https://www.pexels.com/photo/white-and-black-sail-boat-on-ocean-996328/)
 [boat under cloudy sky](https://www.pexels.com/photo/low-angle-photography-of-white-and-brown-boat-under-cloudy-sky-427726/)
+[boat during golden hour sunset](https://www.pexels.com/photo/sailboat-during-golden-hour-2562096/)
 
 
 ## Videos
